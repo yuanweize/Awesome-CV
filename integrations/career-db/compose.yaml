@@ -7,11 +7,11 @@ services:
       POSTGRES_USER: career
       POSTGRES_PASSWORD_FILE: /run/secrets/db_password
     secrets:
-      - db_password
+    - db_password
     ports:
-      - "127.0.0.1:15467:5432"
+    - "127.0.0.1:15467:5432"
     volumes:
-      - career_data:/var/lib/postgresql/data
+    - career_data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U career -d career"]
       interval: 3s
@@ -21,4 +21,4 @@ secrets:
   db_password:
     file: ../../meta/career-db/db_password
 volumes:
-  career_data:
+  career_data: {}
