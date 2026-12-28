@@ -1,3 +1,7 @@
 # Deterministic public-schema and YAML checks. Update deliberately with Dependabot/manual review.
 PyYAML==6.0.3
 yamllint==1.37.1
+
+# PDF inspection and visual portfolio integration tests.
+PyMuPDF==1.27.2
+Pillow==12.3.0

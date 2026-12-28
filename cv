@@ -827,6 +827,7 @@ ${BOLD}Commands:${RESET}
   ${CYAN}tech-audit${RESET} ...        Run local technology inventory; safe mode by default
   ${CYAN}delete${RESET} <profile>      Permanently delete after exact confirmation
   ${CYAN}context${RESET} [options]     Export evidence-bound AI context from a JD
+  ${CYAN}career${RESET} <command>      PostgreSQL/pgvector career knowledge retrieval
   ${CYAN}status${RESET} [--json]       Report memory, application, profile, and warning state
   ${CYAN}structure${RESET} [--json]    Audit stable paths, privacy ignores, templates, and visibility
   ${CYAN}start${RESET} [options]       Create a private JD + application-manifest workspace
@@ -881,6 +882,12 @@ ${BOLD}What's in a profile:${RESET}
 EOF
 }
 
+# Prefer the project's installed Python when no virtual environment is active.
+# The separate career service still resolves its own pinned uv dependencies.
+if [[ -z "${VIRTUAL_ENV:-}" && -x "$SCRIPT_DIR/.venv/bin/python3" ]]; then
+    export PATH="$SCRIPT_DIR/.venv/bin:$PATH"
+fi
+
 # ── Dispatch ──────────────────────────────────────────────────────────────────
 case "${1:-}" in
     init)    shift; cmd_init "$@" ;;
@@ -904,6 +911,7 @@ case "${1:-}" in
     tech-audit) shift; cmd_tech_audit "$@" ;;
     delete)  cmd_delete "${2:-}" ;;
     context) shift; cmd_context "$@" ;;
+    career) shift; bash "$SCRIPT_DIR/integrations/career-db/career.sh" "$@" ;;
     status) shift; cmd_status "$@" ;;
     structure) shift; cmd_structure "$@" ;;
     start) shift; cmd_start "$@" ;;

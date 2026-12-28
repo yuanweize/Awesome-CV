@@ -1,0 +1,112 @@
+{
+  "version": "2026-12-07-v1",
+  "description": "Original fictional profiles; requirements are paraphrases from public employer postings checked 2026-12-07. Labels fixed before running this benchmark. Not independently annotated or blinded.",
+  "sources": {
+    "qa": "https://careers.veeam.com/en/job/prague/performance-qa-engineer/22681/103152577216",
+    "platform": "https://jobs.ashbyhq.com/gen-digital/db1d1471-8829-405a-9c8c-32911db74efb/",
+    "marketing": "https://jobs.ashbyhq.com/apify/56c356d4-c837-443a-8ae5-736cc940e399",
+    "accounting": "https://jobs.ashbyhq.com/rohlik/af47857b-635f-4d7c-8ec9-711ec72a7420"
+  },
+  "profiles": [
+    {
+      "id": "fictional-qa",
+      "claims": {
+        "q01": "Designed repeatable throughput and latency experiments for a backup service using k6 and fio; varied concurrency and dataset size.",
+        "q02": "Instrumented Linux test hosts with sar, iostat and perf; traced an I/O saturation regression to filesystem writeback.",
+        "q03": "Built disposable VMware and Windows Server lab topologies with multiple storage targets and network impairment.",
+        "q04": "Compared PostgreSQL query plans and buffer statistics during a database course; no commercial database administration.",
+        "q05": "Worked with developers to reproduce a customer-reported regression, bisect the faulty change and verify the fix.",
+        "q06": "Used an AI coding assistant to generate test harness scaffolding; manually reviewed assertions and reproduced results.",
+        "q07": "Prepared functional browser test cases and tracked UI defects in an issue tracker.",
+        "q08": "Maintained a small office printer and Wi-Fi network; no enterprise infrastructure responsibility.",
+        "q09": "Completed an introductory Kubernetes tutorial on a laptop; never operated a production cluster.",
+        "q10": "Studied CPU caching, memory paging, TCP retransmission and disk scheduling in university laboratories.",
+        "q11": "Wrote English weekly QA summaries and discussed failures in a cross-functional meeting.",
+        "q12": "Completed a personal budgeting spreadsheet and reconciled monthly household expenses."
+      },
+      "queries": [
+        {"id":"qa-en-01","text":"Measure a product's behavior under rising traffic and determine its scalability limits","relevant":["q01","q02"]},
+        {"id":"qa-en-02","text":"Construct representative complex test infrastructures","relevant":["q03"]},
+        {"id":"qa-cs-03","text":"Diagnostikovat výkonnostní problémy hlášené zákazníky a ověřit opravu","relevant":["q05","q02"]},
+        {"id":"qa-zh-04","text":"用AI辅助自动化测试任务并人工验证结果","relevant":["q06"]},
+        {"id":"qa-en-05","text":"Knowledge of processor, memory, networking and storage internals","relevant":["q10","q02"]},
+        {"id":"qa-gap-06","text":"Independently own production Kubernetes clusters with a 24-hour on-call rotation","relevant":[],"hard_negative":["q09"]}
+      ]
+    },
+    {
+      "id": "fictional-platform",
+      "claims": {
+        "p01": "Implemented and maintained Rust and Python service endpoints for a B2B SaaS application.",
+        "p02": "Ran GKE production workloads, diagnosed failing pods and rollouts, and restored services through deployment rollback.",
+        "p03": "Participated in a weekly incident-response rota, authored blameless incident reports and tracked remediation tasks.",
+        "p04": "Added distributed tracing and latency SLO dashboards, tuned PostgreSQL queries and validated tail latency.",
+        "p05": "Used Terraform to provision GCP projects, VPC rules and service accounts with peer review.",
+        "p06": "Maintained a Helm chart and GitHub Actions delivery pipeline with staged deployments.",
+        "p07": "Built a local Firecracker demonstration; no production virtual-machine orchestration ownership.",
+        "p08": "Completed an AWS certification exam preparation course but did not earn certification.",
+        "p09": "Experimented with AI-assisted log triage and reviewed generated code before merging.",
+        "p10": "Ran an event marketing campaign for a student club.",
+        "p11": "Prepared spreadsheet cost forecasts for a personal server cluster.",
+        "p12": "Developed a static portfolio website using HTML and CSS."
+      },
+      "queries": [
+        {"id":"platform-en-01","text":"Develop robust backend applications with Rust or Python","relevant":["p01"]},
+        {"id":"platform-zh-02","text":"在谷歌云中运行和排查生产容器编排环境","relevant":["p02","p05","p06"]},
+        {"id":"platform-cs-03","text":"Účast na pohotovosti a řešení incidentů s následnou analýzou příčin","relevant":["p03"]},
+        {"id":"platform-en-04","text":"Improve availability and service latency using monitoring signals","relevant":["p04","p02","p03"]},
+        {"id":"platform-en-05","text":"Use AI tooling during engineering and operational diagnosis","relevant":["p09"]},
+        {"id":"platform-gap-06","text":"Own production Firecracker fleet orchestration for thousands of virtual machines","relevant":[],"hard_negative":["p07"]}
+      ]
+    },
+    {
+      "id": "fictional-marketing",
+      "claims": {
+        "m01": "Implemented Segment event schemas for web acquisition and set up server-side conversion events with marketing and engineering.",
+        "m02": "Reconciled Google Ads spend and warehouse conversion events; investigated discrepancies across attribution windows.",
+        "m03": "Created a dbt semantic model in BigQuery with tested campaign identifiers, source dimensions and revenue measures.",
+        "m04": "Introduced a launch checklist covering UTM conventions, event validation and a documented marketing data contract.",
+        "m05": "Built a dashboard that detected missing events and sudden drops in tracking coverage after releases.",
+        "m06": "Ran customer lifecycle email A/B tests and evaluated retention by acquisition cohort.",
+        "m07": "Designed social media assets and edited promotional videos.",
+        "m08": "Entered vendor invoices into an accounting tool but did not close the general ledger.",
+        "m09": "Completed a short SQL course on joins and aggregation.",
+        "m10": "Maintained a personal Linux virtual machine for experimentation.",
+        "m11": "Drafted privacy notices for a club; no legal or compliance certification.",
+        "m12": "Observed a RudderStack demonstration but did not configure a production instance."
+      },
+      "queries": [
+        {"id":"marketing-en-01","text":"Implement customer data collection and backend conversion tracking","relevant":["m01"]},
+        {"id":"marketing-cs-02","text":"Odhalovat nesrovnalosti mezi výdaji kampaní a přiřazenými konverzemi","relevant":["m02"]},
+        {"id":"marketing-zh-03","text":"建设营销数据仓库的统一指标和语义层","relevant":["m03"]},
+        {"id":"marketing-en-04","text":"Enforce agreed event and campaign standards before launch","relevant":["m04","m01"]},
+        {"id":"marketing-en-05","text":"Detect broken marketing attribution or missing analytics signals quickly","relevant":["m05","m02"]},
+        {"id":"marketing-gap-06","text":"Have independently administered a production RudderStack deployment for four years","relevant":[],"hard_negative":["m12","m01"]}
+      ]
+    },
+    {
+      "id": "fictional-accounting",
+      "claims": {
+        "a01": "Prepared monthly journal vouchers and reviewed accruals and prepayments before period closing.",
+        "a02": "Compared general ledger account balances with bank statements and supporting schedules; investigated reconciling items.",
+        "a03": "Processed supplier invoices and customer receivables, checked approvals and resolved unmatched entries.",
+        "a04": "Coordinated month-end checklists with accountants across three legal entities and delivered a consolidated trial balance pack.",
+        "a05": "Prepared audit schedules and retrieved underlying invoices and evidence for an external auditor.",
+        "a06": "Built Excel Power Query checks for duplicate invoice numbers and incorrect cost-center allocations.",
+        "a07": "Used Czech accounting terminology during local bookkeeping and completed a supervised VAT return draft.",
+        "a08": "Operated a household budget and tracked personal receipts.",
+        "a09": "Read about IFRS consolidation but never prepared statutory consolidated financial statements.",
+        "a10": "Designed a marketing campaign report for a volunteer project.",
+        "a11": "Used Python in an introductory data course without deploying an application.",
+        "a12": "Worked with a purchasing team to follow up missing supplier documentation."
+      },
+      "queries": [
+        {"id":"accounting-en-01","text":"Own recurring journal adjustments and closing entries","relevant":["a01","a04"]},
+        {"id":"accounting-zh-02","text":"核对总账科目余额和银行对账单并查明差异","relevant":["a02"]},
+        {"id":"accounting-cs-03","text":"Zajišťovat měsíční účetní závěrku pro více společností","relevant":["a04","a01"]},
+        {"id":"accounting-en-04","text":"Provide documentation supporting external financial audit requests","relevant":["a05"]},
+        {"id":"accounting-en-05","text":"Check payable and receivable transactions for correct posting","relevant":["a03","a06"]},
+        {"id":"accounting-gap-06","text":"Take independent responsibility for statutory IFRS consolidated financial statements","relevant":[],"hard_negative":["a09","a04"]}
+      ]
+    }
+  ]
+}

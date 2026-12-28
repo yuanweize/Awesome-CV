@@ -14,6 +14,12 @@ read `skills/evidence-first-cv/SKILL.md` and only the references it routes to.
 - `src/`, `tools/`, `skills/`, `integrations/`, `docs/`, `templates/`, `examples/`,
   `tests/`, and `.github/` are the public engine. See `docs/OPEN_SOURCE_DATA_MODEL.md`.
 
+## Career Intelligence Engine (staged)
+
+If the ignored `meta/career-db/AIR_INFERENCE.md` exists, follow its owner-specific deployment policy and `runtime.json`. With remote-only mode enabled, never download or run inference models on the control host; use the configured remote API. Do not rebuild indexes or run model comparisons for ordinary JD requests.
+
+For explicitly requested semantic retrieval or migration maintenance, use `docs/CAREER_INTELLIGENCE.md` and `./cv career`. Treat search candidates as unassessed; preserve existing claim and Golden Pack gates. The canonical YAML and normal Fast Application route remain unchanged until the cutover criteria pass.
+
 ## Application route
 
 For a supplied JD: validate the private master and Pack registry, map requirements to

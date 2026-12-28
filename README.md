@@ -26,6 +26,72 @@ JD ANALYSIS → BEST-PACK SELECTION → HUMAN COVER LETTER
 APPLICATION BUNDLE → AUDIT → SUBMISSION RECORD
 ```
 
+## Evidence retrieval, measured
+
+A CV generator is only as good as the evidence it retrieves. The staged Career
+Intelligence engine adds versioned PostgreSQL/pgvector storage, multilingual
+retrieval, cross-encoder ranking and a separate, evidence-governed drafting layer.
+
+![Career retrieval benchmark](docs/assets/career-retrieval-benchmark.svg)
+
+| Evaluation fixture | Result |
+|---|---|
+| Profiles / evidence documents | 4 / 48, entirely fictional |
+| Requirements | 20 positive + 4 deliberate gaps |
+| Qwen3 8B Q8 dense Recall@5 | **100.00%** |
+| Qwen3 8B Q8 dense nDCG@5 | **97.97%** |
+| Important failure | All ranking methods returned hard negatives in 4/4 gap cases |
+
+The fixture is small and author-labeled. These are retrieval metrics, not
+candidate-qualification accuracy. Hybrid search and reranking sometimes hurt
+ranking; the complete per-query results are available in the
+[benchmark report](benchmarks/career-retrieval/README.md).
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A["Career folder<br/>CVs · documents · media"] --> B["Private intake<br/>hash · extract · review"]
+    B --> C[("PostgreSQL + pgvector<br/>claims · evidence · source versions")]
+    B --> M["Embedding service<br/>text / multimodal"]
+    M --> C
+    J["Job description"] --> I["AI client<br/>atomic requirements"]
+    I --> K["Career MCP"]
+    K --> R["Search + rerank"]
+    R <--> C
+    R <--> M
+    R --> K
+    K --> I
+    I --> G["Evidence judgment<br/>direct / adjacent / gap"]
+    G --> P["Approved Pack + tailored draft"]
+    P --> V["Validation / PDF / manifest"]
+```
+
+One database schema; inference can run on the same host or a trusted remote
+machine. The AI client owns interpretation and writing, not the database.
+Unreviewed source evidence never becomes a résumé fact merely because it was
+retrieved.
+
+## Start with your career folder
+
+Put relevant CVs, work and project records, certificates, transcripts, reports,
+screenshots and media into one folder. You do not need to sort each file or
+write a profile schema yourself.
+
+```bash
+./cv career onboard /path/to/career-folder
+```
+
+Connect an AI client to `./cv career mcp`, then ask it to initialize your career
+profile from the intake. It will extract and propose facts, ask only for missing
+mandatory information, and request a concise factual review before approval.
+With an already configured remote inference provider, the folder command also
+indexes the staged sources. Otherwise configure inference once and run
+`./cv career intake-index`. No original files are moved or rewritten.
+
+See [installation and MCP setup](docs/CAREER_INTELLIGENCE.md#folder-first-onboarding-and-mcp-2026-12-07-update).
+The database is shared by the same engine for local and self-hosted deployments.
+
 ## Why
 
 The CV stays stable. The application is adaptive. A job description decides which
@@ -68,9 +134,11 @@ make check
 without overwriting existing files. `./cv demo` compiles a synthetic CV in an isolated
 temporary workspace and writes `output/demo/Awesome-CV_Demo_CV.pdf`.
 
-Next, replace the fictional local data in `meta/master_cv.yaml`, run
-`./cv validate --strict`, and define the Pack or Packs appropriate to your career in
-`meta/golden_packs.yaml`.
+For the existing file-based workflow, replace the fictional data through the agent and run `./cv validate --strict`. For folder-first onboarding, use the Career MCP flow above. Define reviewed Golden Packs after the real profile is ready; never submit the synthetic demo.
+
+## Career Intelligence Engine (staged)
+
+Start with one career folder, then connect a Career MCP client. The staged engine imports sources, supports native-media embeddings through a configured full multimodal provider, and exposes requirement-level search. See [Career Intelligence Engine](docs/CAREER_INTELLIGENCE.md) for the actual onboarding, inference setup, limitations and migration state. Existing claim governance and approved Packs remain authoritative.
 
 ## Public engine and private instance
 

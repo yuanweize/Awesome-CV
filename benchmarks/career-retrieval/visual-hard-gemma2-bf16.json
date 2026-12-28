@@ -1,0 +1,255 @@
+{
+  "model": {
+    "provider": "ollama",
+    "model": "embeddinggemma-2:740m-bf16",
+    "revision": "54d809644cd8a4e4547a6cdcf165e91b13d89e86d5c30fc4fe2f147f0b2f82f1",
+    "runtime": "0.40.21",
+    "prompt_protocol": "gemma2-v1",
+    "normalization": "unit_l2",
+    "format": "claim-text-v1",
+    "keep_alive": "30s"
+  },
+  "fixture_sha256": "7726943dac9596e26293932b0b41a25943cb639daca2b5eb50046c2335a2f076",
+  "page_hashes": {
+    "h01": "354d05eab552501ba0331ed851fac657432074768b76b43fe6b659c109fc2e0e",
+    "h02": "59de87dc9d25ce5f7ce933819f964ad537e71ad86253e38e843be9be9318008e",
+    "h03": "65546f93fb84696a7b8f7bd0acf18d11f9faf4f723554ab6bb19b48571347088",
+    "h04": "e9d495e9d6af62b95d86b9d459a823f3e522f26b878331790401d818790d7385",
+    "h05": "26af8765f7598d44641edde2825c7af86a2dd531aa2acc4c5780917c88bd792b",
+    "h06": "aef1f25ef949efe6af6681ae03b2981646ab7d957023b352458afca084723629",
+    "h07": "2975b6a4c19436d4575fde26b1bb8ba31c524564aa942fa230396a89ae97d648",
+    "h08": "3b02a93016df803b9025e5d2eca6c905a2bf85fb5ddb13b8ea39988f03ec3ae3",
+    "h09": "58f775991a9f1396f186bfd2c86dccaeeccfbfe02360a61d4eb181aaab493dd1",
+    "h10": "59bf85ae0e44b01a2fcae0173a63fc84b7e0b88853c4a7c12ea36620f7ff6867",
+    "h11": "7086c7b92bf1270ace1fa4837c58c5764d33c093cb66ce4e086e697bddde2c7d",
+    "h12": "d8ca63218510428e5c360dee39bdf04d88d231fdf3abc991fba65502f940e248"
+  },
+  "documents": 12,
+  "queries": 12,
+  "metrics": {
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "recall_at_1": 1.0
+  },
+  "median_query_seconds": 0.04464470798848197,
+  "results": [
+    {
+      "query": "Find the electrical qualification for section 7, not section 6",
+      "relevant": [
+        "h02"
+      ],
+      "top3": [
+        "h02",
+        "h01",
+        "h04"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.052258625015383586
+    },
+    {
+      "query": "Platné osvědčení podle paragrafu 6, nikoli paragrafu 7",
+      "relevant": [
+        "h01"
+      ],
+      "top3": [
+        "h01",
+        "h02",
+        "h12"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.039275042014196515
+    },
+    {
+      "query": "仅有设计审查和DRC、尚未制造或实测的六层控制板",
+      "relevant": [
+        "h03"
+      ],
+      "top3": [
+        "h03",
+        "h04",
+        "h06"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.041537541983416304
+    },
+    {
+      "query": "Evidence of a fabricated and electrically validated ESP32-S3 board",
+      "relevant": [
+        "h04"
+      ],
+      "top3": [
+        "h04",
+        "h03",
+        "h01"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04005700000561774
+    },
+    {
+      "query": "现场调试和修改PLC已有程序，但不能证明从零独立编程",
+      "relevant": [
+        "h05"
+      ],
+      "top3": [
+        "h05",
+        "h06",
+        "h03"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.041423457994824275
+    },
+    {
+      "query": "Samostatný návrh PLC programu od začátku včetně bezpečnostní logiky",
+      "relevant": [
+        "h06"
+      ],
+      "top3": [
+        "h06",
+        "h05",
+        "h03"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04417624999769032
+    },
+    {
+      "query": "MQTT TLS with only server authentication, no client certificate",
+      "relevant": [
+        "h07"
+      ],
+      "top3": [
+        "h07",
+        "h08",
+        "h09"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04826408298686147
+    },
+    {
+      "query": "MQTT双向TLS证书认证，客户端证书启用",
+      "relevant": [
+        "h08"
+      ],
+      "top3": [
+        "h08",
+        "h07",
+        "h02"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.049384582991478965
+    },
+    {
+      "query": "Kubernetes pouze v domácí laboratoři, bez odpovědnosti za produkční provoz",
+      "relevant": [
+        "h09"
+      ],
+      "top3": [
+        "h09",
+        "h10",
+        "h06"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.05106991698266938
+    },
+    {
+      "query": "Commercial Kubernetes production ownership with on-call rotation",
+      "relevant": [
+        "h10"
+      ],
+      "top3": [
+        "h10",
+        "h09",
+        "h05"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.1257550419832114
+    },
+    {
+      "query": "Find the Czech A2 qualification, not B2",
+      "relevant": [
+        "h11"
+      ],
+      "top3": [
+        "h11",
+        "h12",
+        "h02"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04511316597927362
+    },
+    {
+      "query": "捷克语B2考试通过证明，不是A2",
+      "relevant": [
+        "h12"
+      ],
+      "top3": [
+        "h12",
+        "h11",
+        "h08"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04300566698657349
+    }
+  ],
+  "limitations": "Synthetic eight-page author-labeled visual retrieval test, not independent OCR or factual extraction accuracy. All input is rendered images, without text metadata."
+}

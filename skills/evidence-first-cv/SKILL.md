@@ -32,6 +32,7 @@ repository, evidence, or Golden maintenance, immediately use
 ## Route the task
 
 - First use / missing private paths: read `references/onboarding.md`.
+- Connected Career MCP or folder-first onboarding: read `references/career-mcp.md`.
 - New facts, corrections, certificates, projects, or evidence: read
   `references/schema.md` and `references/claim-policy.md`.
 - A complete supplied JD or routine application: read

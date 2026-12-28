@@ -1,0 +1,179 @@
+{
+  "model": {
+    "provider": "ollama",
+    "model": "embeddinggemma-2:740m-bf16",
+    "revision": "54d809644cd8a4e4547a6cdcf165e91b13d89e86d5c30fc4fe2f147f0b2f82f1",
+    "runtime": "0.40.21",
+    "prompt_protocol": "gemma2-v1",
+    "normalization": "unit_l2",
+    "format": "claim-text-v1",
+    "keep_alive": "30s"
+  },
+  "fixture_sha256": "24e67ed41229754d23c6f09e72cf742fb29bef73989df1f124a911ba89cae872",
+  "page_hashes": {
+    "v01": "151b5f2da808d256f4cbc593db29fa607a3c3a9bb388cfcb034efb5278ff4fe3",
+    "v02": "18821aef43fc9ca9d0fb9cf109e5f8fafc47f44fe9e1e16bba23e0827869672b",
+    "v03": "fb2993189837dcfdfeedf3eb4579a0a7b39b4f4857fe8f388d78e0a21dd227b6",
+    "v04": "a2e26ca3a57636e4730bf4ecf0e014665e119b287c855d0f2affd6e981e912d0",
+    "v05": "09d2e1c8a67b7d1eb052266c1dc4165441f3abb3e68b4b062a2ff34de723da5b",
+    "v06": "4fc5e89df13f20e45d46e1cd94c4e977b269ba69f31cbf7d28bbe21f0cefbdd8",
+    "v07": "95efb3c093ac4418d7419b89d6b00c560261d72b6d68e69650619ecb08d65d45",
+    "v08": "6028bf0937d3df2db27328388526a36c9edcaa50d988f0034fd4facd13b9f307"
+  },
+  "documents": 8,
+  "queries": 8,
+  "metrics": {
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "recall_at_1": 1.0
+  },
+  "median_query_seconds": 0.041645499994046986,
+  "results": [
+    {
+      "query": "Find the report for on-site ABB robot integration and restoring an automation cell",
+      "relevant": [
+        "v01"
+      ],
+      "top3": [
+        "v01",
+        "v05",
+        "v06"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04720016699866392
+    },
+    {
+      "query": "独立编写Rockwell PLC梯形图程序的证据",
+      "relevant": [
+        "v02"
+      ],
+      "top3": [
+        "v02",
+        "v01",
+        "v03"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04114699998172
+    },
+    {
+      "query": "Šestivrstvá deska ESP32-S3, návrh bez vyrobeného prototypu",
+      "relevant": [
+        "v03"
+      ],
+      "top3": [
+        "v03",
+        "v04",
+        "v05"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.042493499990087
+    },
+    {
+      "query": "Find the physical CAN bus waveform and tested hardware prototype",
+      "relevant": [
+        "v04"
+      ],
+      "top3": [
+        "v04",
+        "v03",
+        "v06"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.03646254100021906
+    },
+    {
+      "query": "生产Linux容器服务发生故障后的恢复记录",
+      "relevant": [
+        "v05"
+      ],
+      "top3": [
+        "v05",
+        "v06",
+        "v01"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04019304199027829
+    },
+    {
+      "query": "Kubernetes practice in a local lab without production responsibility",
+      "relevant": [
+        "v06"
+      ],
+      "top3": [
+        "v06",
+        "v05",
+        "v04"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04578254200168885
+    },
+    {
+      "query": "Porovnání účetní knihy a bankovních výpisů, účetní odsouhlasení",
+      "relevant": [
+        "v07"
+      ],
+      "top3": [
+        "v07",
+        "v08",
+        "v02"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.04214400000637397
+    },
+    {
+      "query": "捷克语A2课程完成证明",
+      "relevant": [
+        "v08"
+      ],
+      "top3": [
+        "v08",
+        "v04",
+        "v06"
+      ],
+      "metrics": {
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "recall_at_1": 1.0
+      },
+      "seconds": 0.03719379199901596
+    }
+  ],
+  "limitations": "Synthetic eight-page author-labeled visual retrieval test, not independent OCR or factual extraction accuracy. All input is rendered images, without text metadata."
+}

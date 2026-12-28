@@ -1,0 +1,1044 @@
+{
+  "encoder": {
+    "model": "microsoft/harrier-oss-v1-0.6b",
+    "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+    "format": "claim-text-v1",
+    "query_prompt": "Instruct: Retrieve verified career evidence relevant to a job requirement or professional capability.\nQuery: ",
+    "sentence_transformers": "5.7.0",
+    "transformers": "5.26.0",
+    "torch": "2.15.0",
+    "device": "mps",
+    "dtype": "float32"
+  },
+  "reranker": null,
+  "profiles": 4,
+  "documents": 48,
+  "positive_queries": 20,
+  "gap_queries": 4,
+  "metrics": {
+    "bm25": {
+      "recall": 0.4583,
+      "mrr": 0.38,
+      "ndcg": 0.3563
+    },
+    "dense": {
+      "recall": 0.95,
+      "mrr": 0.9125,
+      "ndcg": 0.8791
+    },
+    "hybrid": {
+      "recall": 0.85,
+      "mrr": 0.7683,
+      "ndcg": 0.7287
+    }
+  },
+  "median_seconds": 0.0388,
+  "positive_results": [
+    {
+      "id": "qa-en-01",
+      "profile": "fictional-qa",
+      "seconds": 0.041,
+      "top5": {
+        "bm25": [
+          "q09",
+          "q12",
+          "q08",
+          "q11",
+          "q01"
+        ],
+        "dense": [
+          "q01",
+          "q02",
+          "q06",
+          "q05",
+          "q10"
+        ],
+        "hybrid": [
+          "q01",
+          "q05",
+          "q09",
+          "q12",
+          "q08"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.5,
+          "mrr": 0.2,
+          "ndcg": 0.23719771276929622
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584
+        }
+      }
+    },
+    {
+      "id": "qa-en-02",
+      "profile": "fictional-qa",
+      "seconds": 0.0383,
+      "top5": {
+        "bm25": [
+          "q07",
+          "q06",
+          "q02"
+        ],
+        "dense": [
+          "q06",
+          "q05",
+          "q07",
+          "q03",
+          "q01"
+        ],
+        "hybrid": [
+          "q06",
+          "q07",
+          "q02",
+          "q05",
+          "q03"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 0.25,
+          "ndcg": 0.43067655807339306
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 0.2,
+          "ndcg": 0.38685280723454163
+        }
+      }
+    },
+    {
+      "id": "qa-cs-03",
+      "profile": "fictional-qa",
+      "seconds": 0.0455,
+      "top5": {
+        "bm25": [
+          "q09",
+          "q12",
+          "q08",
+          "q11",
+          "q04"
+        ],
+        "dense": [
+          "q05",
+          "q06",
+          "q11",
+          "q07",
+          "q10"
+        ],
+        "hybrid": [
+          "q05",
+          "q11",
+          "q08",
+          "q04",
+          "q09"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584
+        }
+      }
+    },
+    {
+      "id": "qa-zh-04",
+      "profile": "fictional-qa",
+      "seconds": 0.0383,
+      "top5": {
+        "bm25": [],
+        "dense": [
+          "q06",
+          "q05",
+          "q07",
+          "q11",
+          "q01"
+        ],
+        "hybrid": [
+          "q06",
+          "q05",
+          "q07",
+          "q11",
+          "q01"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      }
+    },
+    {
+      "id": "qa-en-05",
+      "profile": "fictional-qa",
+      "seconds": 0.0389,
+      "top5": {
+        "bm25": [
+          "q10",
+          "q03",
+          "q01",
+          "q12",
+          "q08"
+        ],
+        "dense": [
+          "q10",
+          "q08",
+          "q06",
+          "q03",
+          "q02"
+        ],
+        "hybrid": [
+          "q10",
+          "q03",
+          "q08",
+          "q01",
+          "q06"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.8503449055347546
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584
+        }
+      }
+    },
+    {
+      "id": "platform-en-01",
+      "profile": "fictional-platform",
+      "seconds": 0.0382,
+      "top5": {
+        "bm25": [
+          "p01",
+          "p09",
+          "p06",
+          "p05"
+        ],
+        "dense": [
+          "p01",
+          "p09",
+          "p04",
+          "p03",
+          "p06"
+        ],
+        "hybrid": [
+          "p01",
+          "p09",
+          "p06",
+          "p05",
+          "p04"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      }
+    },
+    {
+      "id": "platform-zh-02",
+      "profile": "fictional-platform",
+      "seconds": 0.0389,
+      "top5": {
+        "bm25": [],
+        "dense": [
+          "p02",
+          "p04",
+          "p05",
+          "p06",
+          "p07"
+        ],
+        "hybrid": [
+          "p02",
+          "p04",
+          "p05",
+          "p06",
+          "p07"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.9060254355346823
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.9060254355346823
+        }
+      }
+    },
+    {
+      "id": "platform-cs-03",
+      "profile": "fictional-platform",
+      "seconds": 0.0449,
+      "top5": {
+        "bm25": [
+          "p10",
+          "p11",
+          "p12",
+          "p07",
+          "p06"
+        ],
+        "dense": [
+          "p03",
+          "p09",
+          "p02",
+          "p04",
+          "p01"
+        ],
+        "hybrid": [
+          "p03",
+          "p11",
+          "p01",
+          "p06",
+          "p10"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      }
+    },
+    {
+      "id": "platform-en-04",
+      "profile": "fictional-platform",
+      "seconds": 0.0385,
+      "top5": {
+        "bm25": [
+          "p04",
+          "p12",
+          "p01",
+          "p05",
+          "p02"
+        ],
+        "dense": [
+          "p04",
+          "p03",
+          "p09",
+          "p02",
+          "p11"
+        ],
+        "hybrid": [
+          "p04",
+          "p01",
+          "p09",
+          "p02",
+          "p03"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.6666666666666666,
+          "mrr": 1.0,
+          "ndcg": 0.6508205185601091
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.9674679834891693
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.8529278650606567
+        }
+      }
+    },
+    {
+      "id": "platform-en-05",
+      "profile": "fictional-platform",
+      "seconds": 0.0389,
+      "top5": {
+        "bm25": [
+          "p01",
+          "p04",
+          "p02",
+          "p12",
+          "p09"
+        ],
+        "dense": [
+          "p09",
+          "p02",
+          "p04",
+          "p03",
+          "p06"
+        ],
+        "hybrid": [
+          "p02",
+          "p04",
+          "p09",
+          "p01",
+          "p03"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 1.0,
+          "mrr": 0.2,
+          "ndcg": 0.38685280723454163
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      }
+    },
+    {
+      "id": "marketing-en-01",
+      "profile": "fictional-marketing",
+      "seconds": 0.0386,
+      "top5": {
+        "bm25": [
+          "m06",
+          "m04",
+          "m05",
+          "m02",
+          "m01"
+        ],
+        "dense": [
+          "m01",
+          "m06",
+          "m04",
+          "m05",
+          "m02"
+        ],
+        "hybrid": [
+          "m06",
+          "m04",
+          "m01",
+          "m05",
+          "m02"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 1.0,
+          "mrr": 0.2,
+          "ndcg": 0.38685280723454163
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      }
+    },
+    {
+      "id": "marketing-cs-02",
+      "profile": "fictional-marketing",
+      "seconds": 0.0444,
+      "top5": {
+        "bm25": [
+          "m12",
+          "m04",
+          "m10",
+          "m09",
+          "m11"
+        ],
+        "dense": [
+          "m02",
+          "m04",
+          "m06",
+          "m03",
+          "m01"
+        ],
+        "hybrid": [
+          "m04",
+          "m06",
+          "m03",
+          "m12",
+          "m10"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        }
+      }
+    },
+    {
+      "id": "marketing-zh-03",
+      "profile": "fictional-marketing",
+      "seconds": 0.0408,
+      "top5": {
+        "bm25": [],
+        "dense": [
+          "m04",
+          "m03",
+          "m01",
+          "m06",
+          "m05"
+        ],
+        "hybrid": [
+          "m04",
+          "m03",
+          "m01",
+          "m06",
+          "m05"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      }
+    },
+    {
+      "id": "marketing-en-04",
+      "profile": "fictional-marketing",
+      "seconds": 0.0382,
+      "top5": {
+        "bm25": [
+          "m04",
+          "m03",
+          "m01",
+          "m07",
+          "m09"
+        ],
+        "dense": [
+          "m04",
+          "m01",
+          "m06",
+          "m05",
+          "m07"
+        ],
+        "hybrid": [
+          "m04",
+          "m01",
+          "m03",
+          "m07",
+          "m06"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.9197207891481876
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      }
+    },
+    {
+      "id": "marketing-en-05",
+      "profile": "fictional-marketing",
+      "seconds": 0.0382,
+      "top5": {
+        "bm25": [
+          "m11",
+          "m02",
+          "m05",
+          "m04",
+          "m01"
+        ],
+        "dense": [
+          "m05",
+          "m02",
+          "m06",
+          "m04",
+          "m01"
+        ],
+        "hybrid": [
+          "m05",
+          "m02",
+          "m04",
+          "m11",
+          "m01"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6934264036172708
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      }
+    },
+    {
+      "id": "accounting-en-01",
+      "profile": "fictional-accounting",
+      "seconds": 0.0372,
+      "top5": {
+        "bm25": [
+          "a01",
+          "a03",
+          "a05",
+          "a08",
+          "a06"
+        ],
+        "dense": [
+          "a01",
+          "a02",
+          "a08",
+          "a04",
+          "a03"
+        ],
+        "hybrid": [
+          "a01",
+          "a03",
+          "a08",
+          "a02",
+          "a05"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 0.8772153153380493
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584
+        }
+      }
+    },
+    {
+      "id": "accounting-zh-02",
+      "profile": "fictional-accounting",
+      "seconds": 0.0408,
+      "top5": {
+        "bm25": [],
+        "dense": [
+          "a02",
+          "a03",
+          "a01",
+          "a04",
+          "a05"
+        ],
+        "hybrid": [
+          "a02",
+          "a03",
+          "a01",
+          "a04",
+          "a05"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      }
+    },
+    {
+      "id": "accounting-cs-03",
+      "profile": "fictional-accounting",
+      "seconds": 0.0442,
+      "top5": {
+        "bm25": [],
+        "dense": [
+          "a07",
+          "a04",
+          "a01",
+          "a02",
+          "a03"
+        ],
+        "hybrid": [
+          "a07",
+          "a04",
+          "a01",
+          "a02",
+          "a03"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 0.0,
+          "mrr": 0,
+          "ndcg": 0.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6934264036172708
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6934264036172708
+        }
+      }
+    },
+    {
+      "id": "accounting-en-04",
+      "profile": "fictional-accounting",
+      "seconds": 0.0378,
+      "top5": {
+        "bm25": [
+          "a05",
+          "a09",
+          "a12",
+          "a02"
+        ],
+        "dense": [
+          "a05",
+          "a04",
+          "a02",
+          "a03",
+          "a01"
+        ],
+        "hybrid": [
+          "a05",
+          "a02",
+          "a12",
+          "a09",
+          "a04"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "dense": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      }
+    },
+    {
+      "id": "accounting-en-05",
+      "profile": "fictional-accounting",
+      "seconds": 0.0387,
+      "top5": {
+        "bm25": [
+          "a05",
+          "a06",
+          "a10",
+          "a01",
+          "a03"
+        ],
+        "dense": [
+          "a03",
+          "a01",
+          "a02",
+          "a05",
+          "a04"
+        ],
+        "hybrid": [
+          "a05",
+          "a03",
+          "a01",
+          "a06",
+          "a02"
+        ]
+      },
+      "metrics": {
+        "bm25": {
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6240505200038379
+        },
+        "dense": {
+          "recall": 0.5,
+          "mrr": 1.0,
+          "ndcg": 0.6131471927654584
+        },
+        "hybrid": {
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6509209298071326
+        }
+      }
+    }
+  ],
+  "gap_results": [
+    {
+      "id": "qa-gap-06",
+      "profile": "fictional-qa",
+      "seconds": 0.0407,
+      "top5": {
+        "bm25": [
+          "q09",
+          "q05",
+          "q03",
+          "q02",
+          "q12"
+        ],
+        "dense": [
+          "q09",
+          "q08",
+          "q05",
+          "q03",
+          "q11"
+        ],
+        "hybrid": [
+          "q09",
+          "q05",
+          "q03",
+          "q08",
+          "q11"
+        ]
+      },
+      "hard_negative_in_top5": {
+        "bm25": true,
+        "dense": true,
+        "hybrid": true
+      },
+      "assessment": "unassessed_candidates_only"
+    },
+    {
+      "id": "platform-gap-06",
+      "profile": "fictional-platform",
+      "seconds": 0.0386,
+      "top5": {
+        "bm25": [
+          "p07",
+          "p02",
+          "p10",
+          "p11",
+          "p01"
+        ],
+        "dense": [
+          "p07",
+          "p02",
+          "p04",
+          "p06",
+          "p11"
+        ],
+        "hybrid": [
+          "p07",
+          "p02",
+          "p11",
+          "p01",
+          "p10"
+        ]
+      },
+      "hard_negative_in_top5": {
+        "bm25": true,
+        "dense": true,
+        "hybrid": true
+      },
+      "assessment": "unassessed_candidates_only"
+    },
+    {
+      "id": "marketing-gap-06",
+      "profile": "fictional-marketing",
+      "seconds": 0.039,
+      "top5": {
+        "bm25": [
+          "m12",
+          "m10",
+          "m11",
+          "m01",
+          "m04"
+        ],
+        "dense": [
+          "m12",
+          "m04",
+          "m10",
+          "m05",
+          "m06"
+        ],
+        "hybrid": [
+          "m12",
+          "m10",
+          "m04",
+          "m01",
+          "m05"
+        ]
+      },
+      "hard_negative_in_top5": {
+        "bm25": true,
+        "dense": true,
+        "hybrid": true
+      },
+      "assessment": "unassessed_candidates_only"
+    },
+    {
+      "id": "accounting-gap-06",
+      "profile": "fictional-accounting",
+      "seconds": 0.0385,
+      "top5": {
+        "bm25": [
+          "a09",
+          "a02",
+          "a10",
+          "a04",
+          "a05"
+        ],
+        "dense": [
+          "a09",
+          "a04",
+          "a07",
+          "a05",
+          "a01"
+        ],
+        "hybrid": [
+          "a09",
+          "a04",
+          "a02",
+          "a05",
+          "a10"
+        ]
+      },
+      "hard_negative_in_top5": {
+        "bm25": true,
+        "dense": true,
+        "hybrid": true
+      },
+      "assessment": "unassessed_candidates_only"
+    }
+  ],
+  "limitations": "Fictional, author-labeled, small profiles; not independent ground truth. Gaps are reported separately because ranking is not factual adjudication. This compares ranking, not full CV or hiring outcomes.",
+  "fixture_sha256": "8189cf9c2a50450a8b4e91a8709353bb07e72bbe31d7c0c0f997b3ae43230595"
+}

@@ -1,0 +1,32 @@
+{
+  "version": "2026-12-07-visual-hard-v1",
+  "description": "Original synthetic visually similar document pairs. Tests precise evidence boundaries and numerical distinctions; fixed before runs.",
+  "documents": [
+    {"id":"h01","title":"ELECTRICAL QUALIFICATION","subtitle":"Fictional certificate / technical authorization","lines":["Regulation 194/2022, section 6","Issued: 2026-09-10","Valid until: 2029-09-10","Scope: electrical work under section 6"],"shape":"table"},
+    {"id":"h02","title":"ELECTRICAL QUALIFICATION","subtitle":"Fictional certificate / technical authorization","lines":["Regulation 194/2022, section 7","Issued: 2026-09-10","Valid until: 2029-09-10","Scope: managing electrical activities under section 7"],"shape":"table"},
+    {"id":"h03","title":"PCB DESIGN REVIEW","subtitle":"Controller board / prototype review","lines":["ESP32-S3, six-layer PCB, CAN-FD, RS-485","Schematic and PCB checked with DRC","Board manufactured: NO","Physical electrical validation: NOT PERFORMED"],"shape":"pcb"},
+    {"id":"h04","title":"PCB DESIGN REVIEW","subtitle":"Controller board / prototype review","lines":["ESP32-S3, six-layer PCB, CAN-FD, RS-485","Schematic and PCB checked with DRC","Board manufactured: YES","Physical electrical validation: PASSED"],"shape":"pcb"},
+    {"id":"h05","title":"PRODUCTION AUTOMATION","subtitle":"PLC and robot cell / task record","lines":["ABB robot and Rockwell PLC","Integration and modification of existing program","Independent programming from zero: NO","Scope: commissioning and troubleshooting"],"shape":"robot"},
+    {"id":"h06","title":"PRODUCTION AUTOMATION","subtitle":"PLC and robot cell / task record","lines":["ABB robot and Rockwell PLC","Integration and modification of existing program","Independent programming from zero: YES","Scope: full sequence and safety logic design"],"shape":"robot"},
+    {"id":"h07","title":"NETWORK PERFORMANCE","subtitle":"Service monitoring / validation","lines":["Protocol: MQTT over TLS","Transport security: server authentication only","Client certificate authentication: NO","Test: 500 connections, 40 ms median latency"],"shape":"chart"},
+    {"id":"h08","title":"NETWORK PERFORMANCE","subtitle":"Service monitoring / validation","lines":["Protocol: MQTT over TLS","Transport security: mutual authentication","Client certificate authentication: YES","Test: 500 connections, 40 ms median latency"],"shape":"chart"},
+    {"id":"h09","title":"CLOUD OPERATIONS","subtitle":"Kubernetes / project scope","lines":["Kubernetes deployments and Helm charts","Production cluster ownership: NO","Environment: local learning laboratory","No commercial on-call responsibility"],"shape":"blocks"},
+    {"id":"h10","title":"CLOUD OPERATIONS","subtitle":"Kubernetes / project scope","lines":["Kubernetes deployments and Helm charts","Production cluster ownership: YES","Environment: commercial cloud service","Responsible for production on-call rotation"],"shape":"blocks"},
+    {"id":"h11","title":"LANGUAGE ASSESSMENT","subtitle":"Fictional European language exam","lines":["Czech language","CEFR level A2","Exam completed and passed","Issued 2026-10-12"],"shape":"book"},
+    {"id":"h12","title":"LANGUAGE ASSESSMENT","subtitle":"Fictional European language exam","lines":["Czech language","CEFR level B2","Exam completed and passed","Issued 2026-10-12"],"shape":"book"}
+  ],
+  "queries": [
+    {"text":"Find the electrical qualification for section 7, not section 6","relevant":["h02"]},
+    {"text":"Platné osvědčení podle paragrafu 6, nikoli paragrafu 7","relevant":["h01"]},
+    {"text":"仅有设计审查和DRC、尚未制造或实测的六层控制板","relevant":["h03"]},
+    {"text":"Evidence of a fabricated and electrically validated ESP32-S3 board","relevant":["h04"]},
+    {"text":"现场调试和修改PLC已有程序，但不能证明从零独立编程","relevant":["h05"]},
+    {"text":"Samostatný návrh PLC programu od začátku včetně bezpečnostní logiky","relevant":["h06"]},
+    {"text":"MQTT TLS with only server authentication, no client certificate","relevant":["h07"]},
+    {"text":"MQTT双向TLS证书认证，客户端证书启用","relevant":["h08"]},
+    {"text":"Kubernetes pouze v domácí laboratoři, bez odpovědnosti za produkční provoz","relevant":["h09"]},
+    {"text":"Commercial Kubernetes production ownership with on-call rotation","relevant":["h10"]},
+    {"text":"Find the Czech A2 qualification, not B2","relevant":["h11"]},
+    {"text":"捷克语B2考试通过证明，不是A2","relevant":["h12"]}
+  ]
+}

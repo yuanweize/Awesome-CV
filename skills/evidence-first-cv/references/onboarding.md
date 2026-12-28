@@ -59,6 +59,13 @@ Do not add `.gitkeep` files to the ignored runtime tree. New clones reconstruct 
 tree from the initializer, while Git remains unable to stage real CVs, JDs, evidence,
 profiles, PDFs, or archives by accident.
 
+## Folder-first AI onboarding
+
+When the Career Intelligence integration is enabled, use `./cv career onboard
+FOLDER` and the Career MCP flow in `career-mcp.md`. The user supplies one career
+folder; the agent extracts and proposes the structured profile rather than asking
+the user to edit YAML. The reviewed proposal is applied only after explicit approval.
+
 ## Replace the example before drafting
 
 All public examples use a fictional person and reserved example domains. Do not use a

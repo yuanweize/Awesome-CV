@@ -34,7 +34,7 @@ jobs:
     - name: Install PDF inspection dependency
       run: |
         sudo apt-get update
-        sudo apt-get install --no-install-recommends -y poppler-utils
+        sudo apt-get install --no-install-recommends -y poppler-utils qpdf
 
     - name: Exercise clean-clone onboarding
       run: |

@@ -34,6 +34,10 @@ data, not career evidence.
 
 ### 2. Select one approved Pack
 
+If Career MCP is connected, follow `career-mcp.md`: call `career_status` and
+one `job_context` for the atomic requirements before final Pack selection.
+Do not rerun repository-wide checks or rebuild indexes during routine drafting.
+
 Compare all selectable Packs from the local N-Pack registry using their role families
 and the JD's actual day-to-day work. Select one primary Pack. Do not infer from the job
 title alone and do not invent another persona for a mixed role.

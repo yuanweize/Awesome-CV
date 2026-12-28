@@ -290,6 +290,7 @@ def build_context(
     include_contact: bool,
     explain_scores: bool,
     max_adjacent: int = 4,
+    retrieval_order: list[str] | None = None,
 ) -> str:
     role_families = data.get("role_families", {})
     if role and role not in role_families:
@@ -353,6 +354,19 @@ def build_context(
         ):
             score, reasons = adjacent_claim_score(claim, jd_token_set, role_keywords)
             adjacent_ranked.append((score, reasons, claim))
+    if retrieval_order is not None:
+        # External semantic retrieval is candidate ordering, never eligibility.
+        # Apply the existing direct/adjacent policy before accepting a candidate.
+        positions = {key: i for i, key in enumerate(dict.fromkeys(retrieval_order))}
+        def apply_retrieval_order(pool):
+            return [
+                (len(positions) - positions[claim["id"]],
+                 ["semantic candidate rank:" + str(positions[claim["id"]] + 1), *reasons], claim)
+                for _, reasons, claim in pool
+                if claim.get("id") in positions
+            ]
+        ranked = apply_retrieval_order(ranked)
+        adjacent_ranked = apply_retrieval_order(adjacent_ranked)
     ranked.sort(key=lambda item: (-item[0], item[2].get("id", "")))
     ranked = ranked[:max_claims]
     adjacent_ranked.sort(key=lambda item: (-item[0], item[2].get("id", "")))

@@ -1,0 +1,4 @@
+-r requirements.txt
+imageio-ffmpeg>=0.6,<1
+pypdfium2>=4.30,<6
+Pillow>=11,<14

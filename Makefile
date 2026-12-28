@@ -1,6 +1,12 @@
 .PHONY: all resume coverletter portfolio cv-portfolio merged init demo clean help validate validate-template status structure-check context context-smoke privacy privacy-tracked pdf-audit bundle-audit portfolio-audit role-audit legacy-audit golden-pack-audit cover-letter-audit test check dify-check dify-package prepare-tex-cache
 
 CC = lualatex
+ifeq ($(strip $(VIRTUAL_ENV)),)
+ifneq ($(wildcard .venv/bin/python3),)
+export PATH := $(CURDIR)/.venv/bin:$(PATH)
+PYTHON ?= .venv/bin/python3
+endif
+endif
 PYTHON ?= python3
 WORKSPACE_DIR = workspace
 CURRENT_DIR = $(WORKSPACE_DIR)/current

@@ -1,0 +1,24 @@
+{
+  "version": "2026-12-07-visual-v1",
+  "description": "Original synthetic visual evidence pages. No actual personal records. Labels set before running either model.",
+  "documents": [
+    {"id":"v01","title":"ROBOT COMMISSIONING","subtitle":"Industrial automation / acceptance record","lines":["ABB robot cell - site integration","PLC-controlled safety signals and I/O checks","Robot homing and cycle recovery","Scope: commissioning and troubleshooting, not PLC software design"],"shape":"robot"},
+    {"id":"v02","title":"CONTROL SOFTWARE DEVELOPMENT","subtitle":"PLC engineering / design record","lines":["Rockwell Studio 5000 - ladder logic","New sequence program written from scratch","Safety function design and software validation","Scope: independent PLC program development"],"shape":"logic"},
+    {"id":"v03","title":"PCB DESIGN REVIEW","subtitle":"Electronic engineering / prototype","lines":["ESP32-S3 controller - six-layer board","CAN-FD transceiver and RS-485 interfaces","DRC passed; fabrication pending","Scope: design only, no hardware test results"],"shape":"pcb"},
+    {"id":"v04","title":"HARDWARE VALIDATION","subtitle":"Electronic engineering / laboratory test","lines":["Assembled ESP32-S3 control board","CAN bus waveform and signal integrity","Temperature stress test at 50 C","Scope: physical prototype tested"],"shape":"wave"},
+    {"id":"v05","title":"SERVICE AVAILABILITY","subtitle":"Systems engineering / incident report","lines":["Linux reverse proxy and container services","Latency and availability dashboard","Service restored using rollback","Scope: production incident resolution"],"shape":"chart"},
+    {"id":"v06","title":"CONTAINER LAB","subtitle":"Systems engineering / training record","lines":["Kubernetes local tutorial","Deployments, pods and network configuration","Personal test cluster; no production ownership","Scope: introductory practice"],"shape":"blocks"},
+    {"id":"v07","title":"FINANCIAL RECONCILIATION","subtitle":"Accounting / monthly review","lines":["General ledger and bank statement balances","Resolve unmatched transactions","Prepare audit supporting schedules","Scope: accounting reconciliation"],"shape":"table"},
+    {"id":"v08","title":"LANGUAGE COURSE","subtitle":"Education / completion record","lines":["Czech language A2","Listening, grammar and speaking practice","Course attendance verified","Scope: course completion, not a professional license"],"shape":"book"}
+  ],
+  "queries": [
+    {"text":"Find the report for on-site ABB robot integration and restoring an automation cell","relevant":["v01"]},
+    {"text":"独立编写Rockwell PLC梯形图程序的证据","relevant":["v02"]},
+    {"text":"Šestivrstvá deska ESP32-S3, návrh bez vyrobeného prototypu","relevant":["v03"]},
+    {"text":"Find the physical CAN bus waveform and tested hardware prototype","relevant":["v04"]},
+    {"text":"生产Linux容器服务发生故障后的恢复记录","relevant":["v05"]},
+    {"text":"Kubernetes practice in a local lab without production responsibility","relevant":["v06"]},
+    {"text":"Porovnání účetní knihy a bankovních výpisů, účetní odsouhlasení","relevant":["v07"]},
+    {"text":"捷克语A2课程完成证明","relevant":["v08"]}
+  ]
+}

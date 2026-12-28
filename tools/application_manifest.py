@@ -3,7 +3,9 @@
 
 from pathlib import Path
 import runpy
+import sys
 
-
-SCRIPT = Path(__file__).resolve().parents[1] / "skills" / "evidence-first-cv" / "scripts" / "application_manifest.py"
+scripts = Path(__file__).resolve().parents[1] / "skills" / "evidence-first-cv" / "scripts"
+sys.path.insert(0, str(scripts))
+SCRIPT = scripts / "application_manifest.py"
 runpy.run_path(str(SCRIPT), run_name="__main__")
